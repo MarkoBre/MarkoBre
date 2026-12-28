@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="55" viewBox="0 0 330 55" role="img" aria-label="Open pinglog, a Windows and Linux ping viewer. Example graph.">
+  <style>
+    text {font-family:Arial, Helvetica, sans-serif}
+    .name {fill:#1f2328;font-weight:bold;font-family:Consolas, 'Liberation Mono', monospace}
+    .label {fill:#525e6d}
+    @media (prefers-color-scheme:dark) {
+      .name {fill:#f0f4fa}
+      .label {fill:#abb6c4}
+    }
+  </style>
+  <text class="name" x="1" y="22" font-size="18">pinglog</text>
+  <text class="label" x="1" y="44" font-size="12">Windows &amp; Linux ping viewer</text>
+  <text class="label" x="193" y="14" font-size="11">example</text>
+  <path fill="none" stroke="#e6465e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M192.0 44.4L193.7 44.2L195.4 44.6L197.1 44.6L198.9 44.4L200.6 43.8L202.3 44.4L204.0 44.0L205.7 44.4L207.4 44.6L209.1 44.8L210.9 44.8L212.6 45.1L214.3 44.8L216.0 44.4L217.7 44.0L219.4 42.4L221.1 37.2L222.9 31.2L224.6 40.5L226.3 42.4L228.0 44.0L229.7 44.6L231.4 44.4L233.1 44.4L234.9 44.4L236.6 44.0L238.3 44.4L240.0 44.6L241.7 44.6L243.4 44.8L245.1 44.6L246.9 44.0L248.6 44.6L250.3 44.4L252.0 44.8L253.7 44.2L255.4 43.6L257.1 39.1L258.9 23.0L260.6 33.9L262.3 40.9L264.0 43.4M267.4 44.0L269.1 44.2L270.9 44.8L272.6 45.1L274.3 44.2L276.0 44.6L277.7 44.4L279.4 44.0L281.1 44.2L282.9 43.6L284.6 44.2L286.3 44.6L288.0 45.1L289.7 44.4L291.4 44.2L293.1 44.6L294.9 44.4L296.6 44.6L298.3 44.8L300.0 44.2"/>
+  <circle fill="#ff5970" cx="258.9" cy="23.0" r="2.4"/><path stroke="#ed5069" stroke-width="2" d="M265.7 44v5"/>
+  <path d="M-6 6L6 -6M-5 -6H6V5" stroke="#8794a4" stroke-width="1.8" fill="none" transform="translate(320,27.5)"/>
+</svg>
